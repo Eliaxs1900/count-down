@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../src/visuals/index.ts"],
+  "sourcesContent": ["/*!\n * Pleno · visuals/index.ts\n * © 2026 Elías Martín. Todos los derechos reservados. Código visible solo para consulta (ver LICENSE).\n *\n * El catálogo de visuales. «Plano» no es una visual: es la pantalla sin nada\n * más que los números. Para añadir una, se crea su carpeta con un index.ts que\n * cumpla el contrato de visual.ts y se añade aquí.\n */\nimport { curtain } from './curtain/index.ts';\nimport { hourglass } from './hourglass/index.ts';\nimport type { Visual } from '../contracts/visual.ts';\n\nexport const FLAT = 'flat';\nexport const VISUALS: readonly Visual[] = [hourglass, curtain];\n\n/** La visual con ese id, o null para «Plano» (y para ids que ya no existen). */\nexport function findVisual(id: string): Visual | null {\n  return VISUALS.find((v) => v.id === id) ?? null;\n}\n"],
+  "mappings": "AAAA;;;;;;;GAQA,OAAS,WAAAA,MAAe,qBACxB,OAAS,aAAAC,MAAiB,uBAGnB,MAAMC,EAAO,OACPC,EAA6B,CAACF,EAAWD,CAAO,EAGvD,SAAUI,EAAWC,EAAU,CACnC,OAAOF,EAAQ,KAAMG,GAAMA,EAAE,KAAOD,CAAE,GAAK,IAC7C",
+  "names": ["curtain", "hourglass", "FLAT", "VISUALS", "findVisual", "id", "v"]
+}

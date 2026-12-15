@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../src/core/input.ts"],
+  "sourcesContent": ["/*!\n * Pleno · core/input.ts\n * © 2026 Elías Martín. Todos los derechos reservados. Código visible solo para consulta (ver LICENSE).\n *\n * Lo que llega del ratón o del trackpad, pasado a números. Puro (sin DOM):\n * se prueba con node.\n */\n\n/** Alto de una línea, en px, cuando la rueda cuenta por líneas (deltaMode 1). */\nconst LINE_PX = 16;\n/** Cambio de tamaño por px de rueda, y el máximo por evento. */\nconst PER_PX = 0.01;\nconst MAX_STEP = 0.1;\n\n/**\n * Paso de tamaño para Ctrl + rueda (y el pellizco del trackpad, que llega\n * igual): deltaY en px según deltaMode (0 px, 1 líneas, 2 páginas de\n * pageHeight); hacia arriba crece. Como mucho ±0,1 por evento.\n */\nexport function wheelStep(deltaY: number, deltaMode: number, pageHeight: number): number {\n  const px = deltaMode === 1 ? deltaY * LINE_PX : deltaMode === 2 ? deltaY * pageHeight : deltaY;\n  const step = Math.min(MAX_STEP, Math.max(-MAX_STEP, -px * PER_PX));\n  return step || 0; // sin −0 ni NaN\n}\n"],
+  "mappings": "AAAA;;;;;;GASA,MAAMA,EAAU,GAEVC,EAAS,IACTC,EAAW,GAOX,SAAUC,EAAUC,EAAgBC,EAAmBC,EAAkB,CAC7E,MAAMC,EAAKF,IAAc,EAAID,EAAS,GAAUC,IAAc,EAAID,EAASE,EAAaF,EAExF,OADa,KAAK,IAAI,GAAU,KAAK,IAAI,IAAW,CAACG,EAAK,GAAM,CAAC,GAClD,CACjB",
+  "names": ["LINE_PX", "PER_PX", "MAX_STEP", "wheelStep", "deltaY", "deltaMode", "pageHeight", "px"]
+}

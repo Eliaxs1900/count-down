@@ -105,6 +105,9 @@
               <label><input type="radio" name="mode" value="color" checked><span class="seg-chip seg-color" aria-hidden="true"></span><span data-i18n="mode.color">Color</span></label>
               <label><input type="radio" name="mode" value="black"><span class="seg-chip seg-black" aria-hidden="true"></span><span data-i18n="mode.black">Negro</span></label>
             </fieldset>
+            <fieldset class="segmented" id="visual-toggle">
+              <legend class="sr-only" data-i18n="home.visual">Cuenta atrás</legend>
+            </fieldset>
           </div>
         </article>
 
@@ -156,6 +159,12 @@
           <h2 class="group-title" id="s-color" data-i18n="settings.color">Color</h2>
           <p class="group-sub" id="s-color-sub"></p>
           <div class="palette" id="settings-palette"></div>
+        </section>
+
+        <section class="group" aria-labelledby="s-visual">
+          <h2 class="group-title" id="s-visual" data-i18n="settings.visual">Tipo de cuenta atrás</h2>
+          <p class="group-sub" data-i18n="settings.visualSub"></p>
+          <div class="palette" id="settings-visuals"></div>
         </section>
 
         <section class="group" aria-labelledby="s-screen">
@@ -287,6 +296,7 @@
 
       <div class="stage">
         <p class="r-label" id="r-label">En marcha</p>
+        <div class="r-visual" id="r-visual" aria-hidden="true"><canvas></canvas></div>
         <div class="digits-box" id="digits-box">
           <div class="digits r-digits" id="r-digits" aria-hidden="true"></div>
         </div>
