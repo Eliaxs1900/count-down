@@ -1,0 +1,73 @@
+Pleno — Licencia de código visible (todos los derechos reservados)
+Pleno — Source-Available License (all rights reserved)
+
+Copyright © 2026 Elías Martín (Eliaxs1900). Todos los derechos reservados.
+All rights reserved.
+
+─────────────────────────────── ESPAÑOL ───────────────────────────────
+
+1. Qué es esto. Este repositorio contiene el código fuente, el diseño, los
+   tokens de diseño, los iconos, los textos y la documentación de «Pleno»
+   (en adelante, «el Software»). Se publica para que pueda leerse, no para
+   que pueda reutilizarse. No es software libre ni de código abierto.
+
+2. Lo que se permite. Puedes ver y leer el Software en GitHub o en la web
+   publicada, y usar la aplicación publicada por el titular tal como se
+   ofrece. GitHub permite, según sus propias condiciones, ver el repositorio
+   y crear una bifurcación («fork») dentro de GitHub; esa bifurcación no
+   concede ningún otro derecho de esta licencia.
+
+3. Lo que no se permite sin permiso previo y por escrito del titular:
+   a) copiar, reproducir o descargar el Software, total o parcialmente,
+      salvo la copia temporal que hace el navegador al mostrarlo;
+   b) modificarlo, adaptarlo, traducirlo o crear obras derivadas;
+   c) distribuirlo, publicarlo, sublicenciarlo, venderlo o alquilarlo;
+   d) desplegarlo o alojarlo, ofrecerlo como servicio o incluirlo en otro
+      producto, sitio o aplicación;
+   e) usarlo, en todo o en parte, para entrenar, ajustar o evaluar sistemas
+      de inteligencia artificial o de aprendizaje automático;
+   f) quitar o alterar los avisos de autoría y de derechos.
+
+4. Marcas. «Pleno», su logotipo y su aspecto visual no se pueden usar sin
+   permiso.
+
+5. Sin garantía. El Software se ofrece «tal cual», sin garantía de ningún
+   tipo. El titular no responde de los daños que pueda causar su uso.
+
+6. Permisos. Para cualquier uso no previsto aquí, abre una incidencia
+   («issue») en el repositorio y pide permiso al titular.
+
+─────────────────────────────── ENGLISH ───────────────────────────────
+
+1. What this is. This repository contains the source code, design, design
+   tokens, icons, copy and documentation of "Pleno" (the "Software"). It is
+   published to be read, not to be reused. It is neither free nor open-source
+   software.
+
+2. What is allowed. You may view and read the Software on GitHub or on the
+   published website, and use the application published by the copyright
+   holder as offered. GitHub's own terms let users view the repository and
+   fork it within GitHub; such a fork grants no other right under this
+   license.
+
+3. What is not allowed without the copyright holder's prior written
+   permission:
+   a) copying, reproducing or downloading the Software, in whole or in part,
+      except for the temporary copy a browser makes to display it;
+   b) modifying, adapting, translating or creating derivative works;
+   c) distributing, publishing, sublicensing, selling or renting it;
+   d) deploying or hosting it, offering it as a service or including it in
+      another product, website or application;
+   e) using it, in whole or in part, to train, fine-tune or evaluate
+      artificial-intelligence or machine-learning systems;
+   f) removing or altering authorship and copyright notices.
+
+4. Trademarks. "Pleno", its logo and its visual identity may not be used
+   without permission.
+
+5. No warranty. The Software is provided "as is", without warranty of any
+   kind. The copyright holder is not liable for any damage arising from its
+   use.
+
+6. Permissions. For any use not covered here, open an issue in the
+   repository and ask the copyright holder for permission.
