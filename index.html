@@ -13,6 +13,9 @@
   <title>Pleno</title>
   <meta name="description" content="Pleno: un temporizador a pantalla completa, a todo color y con números enormes.">
   <meta name="color-scheme" content="light dark">
+  <!-- Reserva de minería de textos y datos y de entrenamiento de IA (LICENSE, cláusula 6), legible por máquina (W3C TDMRep). -->
+  <meta name="tdm-reservation" content="1">
+  <meta name="tdm-policy" content="https://github.com/Eliaxs1900/count-down/blob/main/LICENSE">
   <meta name="theme-color" content="#f6f5f1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0d1110" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -22,6 +25,8 @@
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml" id="favicon">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
+  <!-- Clásico y sin defer: pone el color guardado antes del primer pintado (ver app/boot.ts). -->
+  <script src="app/boot.js"></script>
   <link rel="stylesheet" href="styles/tokens.css">
   <link rel="stylesheet" href="styles/app.css">
   <link rel="modulepreload" href="app/main.js">
@@ -100,11 +105,13 @@
             <fieldset class="swatches" id="quick-swatches">
               <legend class="sr-only" data-i18n="home.color">Color</legend>
             </fieldset>
-            <fieldset class="segmented" id="mode-toggle">
-              <legend class="sr-only" data-i18n="home.mode">Fondo</legend>
-              <label><input type="radio" name="mode" value="color" checked><span class="seg-chip seg-color" aria-hidden="true"></span><span data-i18n="mode.color">Color</span></label>
-              <label><input type="radio" name="mode" value="black"><span class="seg-chip seg-black" aria-hidden="true"></span><span data-i18n="mode.black">Negro</span></label>
-            </fieldset>
+            <button class="swap" type="button" id="mode-toggle" aria-describedby="mode-toggle-state">
+              <span class="sr-only" data-i18n="mode.swap">Intercambiar:</span>
+              <span class="swap-label" data-i18n="mode.primary">Color primario</span>
+              <span class="swap-dots" aria-hidden="true"><i class="swap-dot" data-dot="color"></i><i class="swap-dot" data-dot="black"></i></span>
+              <span class="swap-label" data-i18n="mode.secondary">color secundario</span>
+            </button>
+            <span class="sr-only" id="mode-toggle-state"></span>
             <div class="visual-pick">
               <fieldset class="segmented" id="visual-toggle">
                 <legend class="sr-only" data-i18n="home.visual">Cuenta atrás</legend>
@@ -117,11 +124,6 @@
         </article>
 
         <aside class="side">
-          <section class="block" id="recents-block" aria-labelledby="recents-title" hidden>
-            <h2 class="eyebrow" id="recents-title" data-i18n="home.recents">Recientes</h2>
-            <div class="chips" id="recents"></div>
-          </section>
-
           <section class="block" aria-labelledby="saved-title">
             <div class="block-head">
               <h2 class="block-title" id="saved-title" data-i18n="home.saved">Tus temporizadores</h2>
@@ -143,7 +145,7 @@
       </main>
 
       <footer class="foot">
-        <span data-i18n="foot.rights">© 2026 Elías Martín · Código visible, todos los derechos reservados</span>
+        <span data-i18n="foot.rights">© 2026 Elías Martín · Todos los derechos reservados. Source available</span>
         <a class="foot-source" href="https://github.com/Eliaxs1900/count-down" target="_blank" rel="noopener" data-i18n-aria="foot.source" data-i18n-title="foot.source" aria-label="Código fuente en GitHub" title="Código fuente en GitHub">
           <svg class="mark" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>
         </a>
@@ -201,9 +203,17 @@
               <span class="row-text"><span class="row-title" data-i18n="settings.awake">Mantener la pantalla encendida</span><span class="row-sub" data-i18n="settings.awakeSub"></span></span>
               <input type="checkbox" role="switch" class="switch" id="set-awake">
             </label>
+            <label class="row" id="row-gyro">
+              <span class="row-text"><span class="row-title" data-i18n="settings.gyro">Giroscopio</span><span class="row-sub" data-i18n="settings.gyroSub"></span></span>
+              <input type="checkbox" role="switch" class="switch" id="set-gyro">
+            </label>
             <label class="row">
               <span class="row-text"><span class="row-title" data-i18n="settings.ending">Aviso de recta final</span><span class="row-sub" data-i18n="settings.endingSub"></span></span>
               <input type="checkbox" role="switch" class="switch" id="set-ending">
+            </label>
+            <label class="row">
+              <span class="row-text"><span class="row-title" data-i18n="settings.endingFlip">Invertir los colores al final</span><span class="row-sub" data-i18n="settings.endingFlipSub"></span></span>
+              <input type="checkbox" role="switch" class="switch" id="set-ending-flip">
             </label>
           </div>
         </section>
@@ -215,6 +225,11 @@
               <span class="row-text"><span class="row-title" data-i18n="settings.alarmOn">Alarma al terminar</span><span class="row-sub" id="alarm-sub"></span></span>
               <input type="checkbox" role="switch" class="switch" id="set-alarm">
             </label>
+            <div class="row">
+              <label class="row-text" for="set-cues"><span class="row-title" data-i18n="settings.cues">Sonidos al empezar, al acabar y al parar</span><span class="row-sub" data-i18n="settings.cuesSub"></span></label>
+              <button type="button" class="icon-btn sm" id="cues-preview" data-i18n-aria="settings.cuesPreview" data-i18n-title="settings.cuesPreview"><svg class="i" aria-hidden="true"><use href="#i-sound"/></svg></button>
+              <input type="checkbox" role="switch" class="switch" id="set-cues">
+            </div>
             <label class="row" id="row-vibrate">
               <span class="row-text"><span class="row-title" data-i18n="settings.vibrate">Vibración</span><span class="row-sub" data-i18n="settings.vibrateSub"></span></span>
               <input type="checkbox" role="switch" class="switch" id="set-vibrate">
@@ -235,6 +250,17 @@
           </div>
           <fieldset class="rows sounds" id="sounds">
             <legend class="sr-only" data-i18n="settings.sound">Sonido</legend>
+          </fieldset>
+        </section>
+
+        <section class="group" aria-labelledby="s-lang">
+          <h2 class="group-title" id="s-lang" data-i18n="settings.lang">Idioma</h2>
+          <p class="group-sub" data-i18n="settings.langSub"></p>
+          <fieldset class="segmented segmented-sub" id="set-lang">
+            <legend class="sr-only" data-i18n="settings.lang">Idioma</legend>
+            <label><input type="radio" name="set-lang" value="auto"><span data-i18n="settings.langAuto">Automático</span></label>
+            <label><input type="radio" name="set-lang" value="es"><span lang="es">Español</span></label>
+            <label><input type="radio" name="set-lang" value="en"><span lang="en">English</span></label>
           </fieldset>
         </section>
 
@@ -396,11 +422,13 @@
           <svg class="i" aria-hidden="true"><use href="#i-close"/></svg>
         </button>
       </header>
-      <fieldset class="segmented segmented-wide" id="dialog-mode">
-        <legend class="sr-only" data-i18n="home.mode">Fondo</legend>
-        <label><input type="radio" name="dmode" value="color"><span class="seg-chip seg-color" aria-hidden="true"></span><span data-i18n="mode.color">Color</span></label>
-        <label><input type="radio" name="dmode" value="black"><span class="seg-chip seg-black" aria-hidden="true"></span><span data-i18n="mode.black">Negro</span></label>
-      </fieldset>
+      <button class="swap swap-wide" type="button" id="dialog-mode" aria-describedby="dialog-mode-state">
+        <span class="sr-only" data-i18n="mode.swap">Intercambiar:</span>
+        <span class="swap-label" data-i18n="mode.primary">Color primario</span>
+        <span class="swap-dots" aria-hidden="true"><i class="swap-dot" data-dot="color"></i><i class="swap-dot" data-dot="black"></i></span>
+        <span class="swap-label" data-i18n="mode.secondary">color secundario</span>
+      </button>
+      <span class="sr-only" id="dialog-mode-state"></span>
       <div class="palette" id="dialog-palette"></div>
     </div>
   </dialog>

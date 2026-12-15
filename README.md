@@ -2,7 +2,7 @@
 
 Un temporizador que llena la pantalla de color, para verlo desde el otro lado de la sala: en clase, en una charla, en la cocina o en el gimnasio.
 
-> **Código visible, todos los derechos reservados.** Puedes leer este repositorio, pero no copiarlo, modificarlo, redistribuirlo ni desplegarlo. Las condiciones están en [LICENSE](LICENSE).
+> **© 2026 Elías Martín · Todos los derechos reservados · Source available.** Puedes leer este repositorio, pero no copiarlo, modificarlo, redistribuirlo, desplegarlo ni usarlo para entrenar IA. Las condiciones están en [LICENSE](LICENSE).
 
 ## Qué hay aquí
 
@@ -15,6 +15,6 @@ El desarrollo (pruebas, scripts, diseño y las futuras apps nativas) vive en un 
 
 ## Privacidad
 
-No hay servidor de aplicación ni cuentas. Los ajustes, colores propios y temporizadores se guardan en `localStorage` de tu navegador. Una cookie de identidad (`pleno_id`, un identificador aleatorio, un año) identifica el dispositivo y se puede borrar desde *Ajustes → Privacidad*. Nada sale del navegador.
+No hay servidor de aplicación, cuentas ni analítica. Los ajustes, colores propios y temporizadores se guardan en `localStorage` de tu navegador. Una cookie propia y anónima (`pleno_id`, un identificador aleatorio, un año) identifica el dispositivo y se puede borrar desde *Ajustes → Privacidad*. Nada sale del navegador.
 
 © 2026 Elías Martín.

@@ -17,6 +17,10 @@
  * - con movimiento reducido no se anima nada: el anfitrión llama a settle()
  *   y pinta una vez por segundo;
  * - step() dice si hay movimiento rápido; si no, el anfitrión pinta a 4 fps;
+ *   con movimiento, frameRate() dice a qué ritmo (si no, al de la pantalla);
+ * - la física no depende de los fps: el anfitrión parte cada fotograma en
+ *   pasos que no pasan de maxStep, y lo que pasa en un instante se calcula en
+ *   ese instante (ver visuals/sdk/motion.ts);
  * - se pinta con la GPU siempre que se pueda (WebGL2, Baseline): el lienzo 2D
  *   queda solo como respaldo.
  */

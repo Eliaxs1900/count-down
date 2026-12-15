@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../src/core/lang.ts"],
+  "sourcesContent": ["/*!\n * Pleno · core/lang.ts\n * © 2026 Elías Martín. Todos los derechos reservados. Código visible solo para consulta (ver LICENSE).\n */\n\n/**\n * Qué idioma usar: el elegido en Ajustes y, en automático, el primero de los del navegador (en su\n * orden de preferencia) que la app conoce; si no conoce ninguno, el de reserva (inglés).\n */\nexport function pickLang<L extends string>(chosen: string, browser: readonly string[], known: readonly L[], fallback: L): L {\n  const has = (x: string): x is L => (known as readonly string[]).includes(x);\n  if (has(chosen)) return chosen;\n  for (const tag of browser) {\n    const base = tag.toLowerCase().split('-')[0] ?? '';\n    if (has(base)) return base;\n  }\n  return fallback;\n}\n"],
+  "mappings": "AAAA;;;GASM,SAAUA,EAA2BC,EAAgBC,EAA4BC,EAAqBC,EAAW,CACrH,MAAMC,EAAOC,GAAuBH,EAA4B,SAASG,CAAC,EAC1E,GAAID,EAAIJ,CAAM,EAAG,OAAOA,EACxB,UAAWM,KAAOL,EAAS,CACzB,MAAMM,EAAOD,EAAI,YAAW,EAAG,MAAM,GAAG,EAAE,CAAC,GAAK,GAChD,GAAIF,EAAIG,CAAI,EAAG,OAAOA,CACxB,CACA,OAAOJ,CACT",
+  "names": ["pickLang", "chosen", "browser", "known", "fallback", "has", "x", "tag", "base"]
+}

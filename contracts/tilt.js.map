@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../../src/contracts/tilt.ts"],
+  "sourcesContent": ["/*!\n * Pleno · contracts/tilt.ts\n * © 2026 Elías Martín. Todos los derechos reservados. Código visible solo para consulta (ver LICENSE).\n *\n * El sensor de inclinación: cuánto está girada la pantalla respecto a la\n * gravedad. Cada plataforma lo hace con lo suyo (en la web, devicemotion;\n * en iOS, Core Motion; en Android, el acelerómetro) y todas dan lo mismo,\n * para que la clepsidra se comporte igual en todas.\n * Solo tipos: la de la web está en visuals/sdk/tilt.ts.\n */\n\nexport interface Tilt {\n  /**\n   * Ángulo de la pantalla en el mundo, en radianes, de −π a π y a favor de\n   * las agujas del reloj: 0 con el móvil de pie (en el giro de pantalla que\n   * tenga), ±π/2 tumbado de lado, ±π boca abajo. Suavizado, para que el\n   * pulso no tiemble. Plano sobre la mesa no hay «abajo» en la pantalla y\n   * tiende a 0. Es 0 si está apagado, sin sensor, sin permiso o con\n   * «reducir movimiento».\n   */\n  readonly angle: number;\n  /** El ajuste «Giroscopio» (encendido de serie). Apagado, no escucha y angle es 0. */\n  enabled: boolean;\n  /**\n   * Escucha para alguien, que se entera de cada cambio de angle que se note.\n   * Solo escucha mientras alguien lo usa. Devuelve cómo dejarlo.\n   */\n  use(onChange: () => void): () => void;\n  /**\n   * Pide permiso donde haga falta (en iPhone, solo vale dentro de un gesto:\n   * un toque). Donde no, no hace nada.\n   */\n  allow(): void;\n}\n"],
+  "mappings": "AAAA;;;;;;;;;",
+  "names": []
+}

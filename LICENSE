@@ -1,73 +1,230 @@
+SPDX-License-Identifier: LicenseRef-Pleno-Codigo-Visible
+TDM-Reservation: 1
+TDM-Policy: https://github.com/Eliaxs1900/count-down/blob/main/LICENSE
+
 Pleno — Licencia de código visible (todos los derechos reservados)
 Pleno — Source-Available License (all rights reserved)
 
 Copyright © 2026 Elías Martín (Eliaxs1900). Todos los derechos reservados.
 All rights reserved.
 
+Versión 2 · 15 de diciembre de 2026 / Version 2 · 15 December 2026
+
 ─────────────────────────────── ESPAÑOL ───────────────────────────────
 
-1. Qué es esto. Este repositorio contiene el código fuente, el diseño, los
-   tokens de diseño, los iconos, los textos y la documentación de «Pleno»
-   (en adelante, «el Software»). Se publica para que pueda leerse, no para
-   que pueda reutilizarse. No es software libre ni de código abierto.
+1. Objeto y alcance. Este repositorio y la aplicación web publicada
+   comprenden el programa de ordenador «Pleno» (el código fuente y el código
+   que se ejecuta en el navegador) y sus elementos creativos: diseño visual,
+   iconos, gráficos, hojas de estilo, textos y documentación (en conjunto,
+   «el Proyecto»). El Proyecto se hace público solo para que pueda leerse e
+   inspeccionarse y para usar la instancia oficial que ofrece el titular. No
+   es software libre ni de código abierto: todos los derechos de propiedad
+   intelectual que no se conceden aquí de forma expresa quedan reservados.
 
-2. Lo que se permite. Puedes ver y leer el Software en GitHub o en la web
-   publicada, y usar la aplicación publicada por el titular tal como se
-   ofrece. GitHub permite, según sus propias condiciones, ver el repositorio
-   y crear una bifurcación («fork») dentro de GitHub; esa bifurcación no
-   concede ningún otro derecho de esta licencia.
+2. Autoría y responsabilidad. El Proyecto se ha desarrollado con ayuda de
+   herramientas de inteligencia artificial, siempre bajo la dirección, la
+   selección, la revisión y la decisión final del titular. El uso de esas
+   herramientas no cambia quién responde del Proyecto: el titular es su autor
+   y su único responsable legal.
 
-3. Lo que no se permite sin permiso previo y por escrito del titular:
-   a) copiar, reproducir o descargar el Software, total o parcialmente,
-      salvo la copia temporal que hace el navegador al mostrarlo;
-   b) modificarlo, adaptarlo, traducirlo o crear obras derivadas;
-   c) distribuirlo, publicarlo, sublicenciarlo, venderlo o alquilarlo;
-   d) desplegarlo o alojarlo, ofrecerlo como servicio o incluirlo en otro
-      producto, sitio o aplicación;
-   e) usarlo, en todo o en parte, para entrenar, ajustar o evaluar sistemas
-      de inteligencia artificial o de aprendizaje automático;
-   f) quitar o alterar los avisos de autoría y de derechos.
+3. Usos permitidos. Puedes:
+   a) ver y leer el Proyecto en GitHub o en la web publicada;
+   b) usar la aplicación «Pleno» en la instancia oficial publicada por el
+      titular, incluidas las copias técnicas transitorias o de caché que el
+      navegador necesite para cargarla y ejecutarla (art. 31.1 del Texto
+      Refundido de la Ley de Propiedad Intelectual, TRLPI);
+   c) solo dentro de GitHub, ver y bifurcar («fork») el repositorio en los
+      términos que prevean en cada momento los Términos de Servicio de
+      GitHub. Una bifurcación no concede ningún otro derecho de copia local,
+      modificación, despliegue, redistribución o explotación.
 
-4. Marcas. «Pleno», su logotipo y su aspecto visual no se pueden usar sin
-   permiso.
+4. Usos no permitidos. Salvo permiso previo y por escrito del titular, y sin
+   perjuicio de la cláusula 5, no se permite:
+   a) copiar, reproducir, descargar o clonar el Proyecto, total o
+      parcialmente, fuera de los supuestos de la cláusula 3;
+   b) modificarlo, adaptarlo, traducirlo, corregir sus errores o crear obras
+      derivadas (a efectos del art. 100.1 TRLPI, el titular se reserva la
+      corrección de errores);
+   c) distribuirlo, publicarlo, comunicarlo públicamente, sublicenciarlo,
+      cederlo, venderlo o alquilarlo;
+   d) desplegarlo o alojarlo en servidores propios o de terceros, ofrecerlo
+      como servicio o incluirlo en otro producto, sitio o aplicación, con o
+      sin ánimo de lucro;
+   e) usarlo para minería de textos y datos o en sistemas de inteligencia
+      artificial, en los términos de la cláusula 6;
+   f) quitar, ocultar o alterar los avisos de autoría, titularidad o licencia.
+   Esta licencia no concede licencias implícitas, derechos de patente ni
+   facultades de sublicencia.
 
-5. Sin garantía. El Software se ofrece «tal cual», sin garantía de ningún
-   tipo. El titular no responde de los daños que pueda causar su uso.
+5. Límites legales imperativos. Nada en esta licencia limita los derechos que
+   la ley reconoce sin posibilidad de pacto en contrario, en particular:
+   a) los del usuario legítimo de un programa de ordenador previstos en los
+      arts. 100.2, 100.3 y 100.5 del TRLPI (arts. 5.2, 5.3 y 6 de la
+      Directiva 2009/24/CE): la copia de seguridad necesaria para un uso
+      autorizado; observar, estudiar y verificar el funcionamiento del
+      programa durante los actos autorizados; y la interoperabilidad en los
+      estrictos términos legales;
+   b) la minería de textos y datos con fines de investigación científica de
+      los organismos de investigación y las instituciones responsables del
+      patrimonio cultural (art. 67 del Real Decreto-ley 24/2021 y arts. 3 y
+      7.1 de la Directiva (UE) 2019/790);
+   c) cualquier otro límite o excepción inderogable de la legislación
+      española o de la Unión Europea.
 
-6. Permisos. Para cualquier uso no previsto aquí, abre una incidencia
+6. Reserva de minería de textos y datos e inteligencia artificial. Conforme
+   al art. 4.3 de la Directiva (UE) 2019/790 y al art. 67.3 del Real
+   Decreto-ley 24/2021, el titular se reserva de forma expresa todos los
+   derechos sobre el Proyecto frente a cualquier reproducción, extracción o
+   uso con fines de minería de textos y datos, y para crear conjuntos de
+   datos o entrenar, ajustar, validar o evaluar modelos o sistemas de
+   inteligencia artificial o de aprendizaje automático, salvo el supuesto
+   imperativo de la cláusula 5.b. Esta reserva también se expresa de forma
+   legible por máquina: en la web publicada, con robots.txt, el protocolo
+   TDMRep del W3C (/.well-known/tdmrep.json) y metaetiquetas HTML; y en el
+   repositorio, con las líneas de cabecera de este fichero.
+
+7. Signos distintivos e identidad visual. El nombre «Pleno», su logotipo y su
+   identidad visual son del titular y no pueden usarse sin su permiso previo
+   y por escrito para identificar productos o servicios de terceros ni de
+   forma que cause confusión o sugiera un respaldo oficial, sin perjuicio de
+   los usos descriptivos o referenciales que permita la ley.
+
+8. Sin garantía y límite de responsabilidad. En la máxima medida que permita
+   la ley aplicable, el Proyecto y la aplicación publicada se ofrecen «tal
+   cual» y «según disponibilidad», sin garantías expresas ni implícitas de
+   funcionamiento ininterrumpido, ausencia de errores o idoneidad para un fin
+   concreto, y el titular no responde de daños indirectos, lucro cesante o
+   pérdida de datos derivados de su uso o de la imposibilidad de usarlos.
+   Esto no excluye ni reduce la responsabilidad que la ley no permite
+   excluir, en particular la derivada de dolo, culpa grave o daños
+   personales, ni los derechos irrenunciables de los consumidores y usuarios
+   (Real Decreto Legislativo 1/2007 y demás normativa imperativa).
+
+9. Divisibilidad. Si un tribunal competente declarase nula, ineficaz o
+   inaplicable alguna disposición de esta licencia, la invalidez afectará
+   solo a esa disposición y el resto seguirá vigente.
+
+10. Ley aplicable, jurisdicción e idioma. Esta licencia se rige por la
+   legislación española. Si el usuario es consumidor, esta elección no le
+   priva de la protección de las normas imperativas del país de su
+   residencia habitual (art. 6.2 del Reglamento (CE) n.º 593/2008, Roma I).
+   Las controversias se someten a los juzgados y tribunales españoles que
+   correspondan según las normas procesales; si el usuario es consumidor, se
+   aplica el fuero imperativo de su domicilio (Reglamento (UE) n.º 1215/2012,
+   Bruselas I bis, y art. 90.2 del Real Decreto Legislativo 1/2007). Esta
+   licencia se redacta en español; si hay discrepancias con una traducción,
+   incluida la inglesa, prevalece la versión en español.
+
+11. Permisos. Para cualquier uso no previsto aquí, abre una incidencia
    («issue») en el repositorio y pide permiso al titular.
 
 ─────────────────────────────── ENGLISH ───────────────────────────────
 
-1. What this is. This repository contains the source code, design, design
-   tokens, icons, copy and documentation of "Pleno" (the "Software"). It is
-   published to be read, not to be reused. It is neither free nor open-source
-   software.
+This English version is a translation; if it differs from the Spanish
+version, the Spanish version prevails.
 
-2. What is allowed. You may view and read the Software on GitHub or on the
-   published website, and use the application published by the copyright
-   holder as offered. GitHub's own terms let users view the repository and
-   fork it within GitHub; such a fork grants no other right under this
-   license.
+1. Subject and scope. This repository and the published web application
+   comprise the computer program "Pleno" (its source code and the code that
+   runs in the browser) and its creative elements: visual design, icons,
+   graphics, style sheets, copy and documentation (together, "the
+   Project"). The Project is made public only so that it can be read and
+   inspected and so that the official instance offered by the copyright
+   holder can be used. It is neither free nor open-source software: all
+   intellectual property rights not expressly granted here are reserved.
 
-3. What is not allowed without the copyright holder's prior written
-   permission:
-   a) copying, reproducing or downloading the Software, in whole or in part,
-      except for the temporary copy a browser makes to display it;
-   b) modifying, adapting, translating or creating derivative works;
-   c) distributing, publishing, sublicensing, selling or renting it;
-   d) deploying or hosting it, offering it as a service or including it in
-      another product, website or application;
-   e) using it, in whole or in part, to train, fine-tune or evaluate
-      artificial-intelligence or machine-learning systems;
-   f) removing or altering authorship and copyright notices.
+2. Authorship and responsibility. The Project has been developed with the
+   help of artificial-intelligence tools, always under the direction,
+   selection, review and final decision of the copyright holder. The use of
+   those tools does not change who answers for the Project: the copyright
+   holder is its author and solely legally responsible for it.
 
-4. Trademarks. "Pleno", its logo and its visual identity may not be used
-   without permission.
+3. What is allowed. You may:
+   a) view and read the Project on GitHub or on the published website;
+   b) use the "Pleno" application on the official instance published by the
+      copyright holder, including the transient or cache copies the browser
+      needs to load and run it (art. 31.1 of the Spanish Intellectual
+      Property Act, TRLPI);
+   c) within GitHub only, view and fork the repository as GitHub's Terms of
+      Service allow from time to time. A fork grants no other right of
+      local copying, modification, deployment, redistribution or
+      exploitation.
 
-5. No warranty. The Software is provided "as is", without warranty of any
-   kind. The copyright holder is not liable for any damage arising from its
-   use.
+4. What is not allowed. Without the copyright holder's prior written
+   permission, and subject to clause 5, you may not:
+   a) copy, reproduce, download or clone the Project, in whole or in part,
+      beyond the cases in clause 3;
+   b) modify, adapt, translate or correct it, or create derivative works
+      (for the purposes of art. 100.1 TRLPI, error correction is reserved to
+      the copyright holder);
+   c) distribute, publish, communicate to the public, sublicense, assign,
+      sell or rent it;
+   d) deploy or host it on your own or third-party servers, offer it as a
+      service or include it in another product, website or application,
+      whether for profit or not;
+   e) use it for text and data mining or in artificial-intelligence systems,
+      as set out in clause 6;
+   f) remove, hide or alter authorship, ownership or licence notices.
+   This licence grants no implied licences, patent rights or right to
+   sublicense.
 
-6. Permissions. For any use not covered here, open an issue in the
+5. Mandatory legal limits. Nothing in this licence limits the rights the law
+   grants and does not allow to be excluded by contract, in particular:
+   a) those of the lawful user of a computer program under arts. 100.2,
+      100.3 and 100.5 TRLPI (arts. 5(2), 5(3) and 6 of Directive
+      2009/24/EC): a back-up copy needed for authorised use; observing,
+      studying and testing how the program works during authorised acts;
+      and interoperability within the strict legal terms;
+   b) text and data mining for scientific research by research
+      organisations and cultural heritage institutions (art. 67 of Royal
+      Decree-law 24/2021 and arts. 3 and 7(1) of Directive (EU) 2019/790);
+   c) any other mandatory limitation or exception under Spanish or European
+      Union law.
+
+6. Reservation of text and data mining and artificial intelligence. Under
+   art. 4(3) of Directive (EU) 2019/790 and art. 67.3 of Royal Decree-law
+   24/2021, the copyright holder expressly reserves all rights in the
+   Project against any reproduction, extraction or use for text and data
+   mining, and for building datasets or training, fine-tuning, validating
+   or evaluating artificial-intelligence or machine-learning models or
+   systems, except for the mandatory case in clause 5.b. This reservation
+   is also expressed in machine-readable form: on the published website,
+   through robots.txt, the W3C TDMRep protocol (/.well-known/tdmrep.json)
+   and HTML meta tags; and in the repository, through the header lines of
+   this file.
+
+7. Distinctive signs and visual identity. The name "Pleno", its logo and its
+   visual identity belong to the copyright holder and may not be used
+   without prior written permission to identify third-party products or
+   services or in a way that causes confusion or suggests official
+   endorsement, without prejudice to descriptive or referential uses
+   allowed by law.
+
+8. No warranty and limitation of liability. To the fullest extent permitted
+   by applicable law, the Project and the published application are
+   provided "as is" and "as available", without express or implied
+   warranties of uninterrupted operation, freedom from errors or fitness for
+   a particular purpose, and the copyright holder is not liable for
+   indirect damages, loss of profits or loss of data arising from their use
+   or inability to use them. This does not exclude or reduce liability that
+   the law does not allow to be excluded, in particular for wilful
+   misconduct, gross negligence or personal injury, nor the non-waivable
+   rights of consumers and users (Royal Legislative Decree 1/2007 and other
+   mandatory rules).
+
+9. Severability. If a competent court declares any provision of this
+   licence void, ineffective or unenforceable, the invalidity affects only
+   that provision and the rest remains in force.
+
+10. Governing law, jurisdiction and language. This licence is governed by
+   Spanish law. If the user is a consumer, this choice does not deprive
+   them of the protection of the mandatory rules of their country of
+   habitual residence (art. 6(2) of Regulation (EC) No 593/2008, Rome I).
+   Disputes are submitted to the Spanish courts that have jurisdiction
+   under procedural rules; if the user is a consumer, the mandatory
+   jurisdiction of their domicile applies (Regulation (EU) No 1215/2012,
+   Brussels I bis, and art. 90.2 of Royal Legislative Decree 1/2007). This
+   licence is written in Spanish; if a translation, including this English
+   one, differs, the Spanish version prevails.
+
+11. Permissions. For any use not covered here, open an issue in the
    repository and ask the copyright holder for permission.
