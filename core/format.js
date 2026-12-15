@@ -1,0 +1,7 @@
+/*!
+ * Pleno · core/format.ts
+ * © 2026 Elías Martín. Todos los derechos reservados. Código visible solo para consulta (ver LICENSE).
+ *
+ * Tiempo ⇄ texto, sin DOM.
+ */const f=1e3,M=6e4,N=36e5,x=86399e3;function a(o,t="ceil"){const s=Math.max(0,t==="ceil"?Math.ceil(o/1e3-1e-9):Math.floor(o/1e3));return{h:Math.floor(s/3600),m:Math.floor(s%3600/60),s:s%60}}const p=({h:o,m:t,s})=>Math.min(86399e3,(o*3600+t*60+s)*1e3),r=o=>String(o).padStart(2,"0");function h(o,t="ceil"){const{h:s,m:n,s:e}=a(o,t);return s>0?[String(s),r(n),r(e)]:[r(n),r(e)]}const S=(o,t="ceil")=>h(o,t).join(":");function d(o){const t=o.replace(/\D/g,"").slice(-6).padStart(6,"0"),s=Number(t.slice(0,2)),n=Number(t.slice(2,4)),e=Number(t.slice(4,6));return p({h:Math.min(s,23),m:n,s:e})}function D(o){const{h:t,m:s,s:n}=a(o);return`${r(t)}${r(s)}${r(n)}`.replace(/^0+/,"")}function E(o){const t=o.replace(/\D/g,"").slice(-6).padStart(6,"0");return{h:Number(t.slice(0,2)),m:Number(t.slice(2,4)),s:Number(t.slice(4,6))}}function g(o,t,s="long"){const{h:n,m:e,s:u}=a(o),c={};n&&(c.hours=n),e&&(c.minutes=e),(u||!n&&!e)&&(c.seconds=u);const l=Intl.DurationFormat;if(l)return new l(t,{style:s}).format(c);const m=t.startsWith("es"),i=[];return n&&i.push(`${n} h`),e&&i.push(`${e} min`),c.seconds!==void 0&&i.push(`${u} s`),i.join(" ")}export{N as HOUR,x as MAX_MS,M as MINUTE,f as SECOND,h as clockGroups,S as clockText,E as digitsToHms,d as digitsToMs,g as durationLabel,p as fromHms,D as msToDigits,a as toHms};
+//# sourceMappingURL=format.js.map

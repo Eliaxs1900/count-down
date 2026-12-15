@@ -1,0 +1,8 @@
+/*!
+ * Pleno · app/views/palette.ts
+ * © 2026 Elías Martín. Todos los derechos reservados. Código visible solo para consulta (ver LICENSE).
+ *
+ * Muestras y cuadrícula de colores. Son radios nativos: el teclado, los
+ * lectores de pantalla y el foco funcionan sin código extra.
+ */import{h as t,icon as i}from"../dom.js";import{lang as p,t as d}from"../i18n.js";import{allColors as u}from"../store.js";function f(a,n,r,l){const e=t("input",{type:"radio",name:n,value:a.id,checked:r,attrs:{"aria-label":a.name}});return e.addEventListener("change",()=>e.checked&&l(a.id)),t("label",{class:"swatch",title:a.name,style:{"--c":a.hex}},e,t("span",{class:"chip"},i("check")))}function k(a,n){const r=u(p).map(e=>{const s=t("input",{type:"radio",name:n.group,value:e.id,checked:e.id===n.selected,attrs:{"aria-label":e.name}});s.addEventListener("change",()=>s.checked&&n.onPick(e.id));const c=t("label",{class:"pal",style:{"--c":e.hex}},s,t("span",{class:"pal-preview",attrs:{"aria-hidden":"true"}},"25:00"),t("span",{class:"pal-name"},e.name));if(!e.custom)return c;const o=t("button",{type:"button",class:"pal-edit",attrs:{"aria-label":d("editor.editColor",{name:e.name})}},i("edit"));return o.addEventListener("click",()=>n.onEdit(e.id)),t("div",{class:"pal-wrap"},c,o)}),l=t("button",{type:"button",class:"pal-new"},i("plus"),t("span",{},d("settings.create")));l.addEventListener("click",n.onCreate),a.replaceChildren(...r,l)}function v(a,n,r){for(const l of a.querySelectorAll(`input[name="${n}"]`))l.checked=l.value===r}export{k as renderPalette,f as swatch,v as syncChecked};
+//# sourceMappingURL=palette.js.map
