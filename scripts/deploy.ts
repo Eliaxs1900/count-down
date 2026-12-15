@@ -28,7 +28,8 @@ if (!existsSync(join(root, 'dist', 'index.html'))) {
 
 execFileSync(
   'rsync',
-  ['-rlt', '--delete', '--chmod=D755,F644', '--human-readable', '--stats', `${join(root, 'dist')}/`, target.endsWith('/') ? target : `${target}/`],
+  // Opciones que entienden tanto rsync como openrsync (el de macOS).
+  ['-rlt', '--delete', '--stats', `${join(root, 'dist')}/`, target.endsWith('/') ? target : `${target}/`],
   { stdio: 'inherit' },
 );
 console.log(`\n✓ Publicado en ${target}`);
